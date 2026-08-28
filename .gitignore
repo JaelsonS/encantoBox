@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+*.local
+
+# Logs / cache
+.DS_Store
+*.log
+npm-debug.log*
+.vite/
+node_modules/.tmp/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Editor / deploy
+.vercel/
+.idea/
+*.swp

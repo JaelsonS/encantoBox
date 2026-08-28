@@ -1,0 +1,13 @@
+{
+  "title": "Encanto Box | Boxes e Presentes Personalizados em Coimbra",
+  "description": "Boxes e presentes personalizados preparados com carinho em Coimbra. Crie a sua própria Encanto Box e transforme cada momento em uma memória especial.",
+  "language": "pt-PT",
+  "robots": { "index": true },
+  "icons": {
+    "icon": "/favicon-32.png"
+  },
+  "openGraph": {
+    "image": "/og-image.jpg"
+  },
+  "accessibility": { "addBypassLinks": false }
+}
